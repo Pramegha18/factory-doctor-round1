@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.csv
+*.npy
+*.npz
+starter_notebook.ipynb
+PROBLEM_STATEMENT.md
